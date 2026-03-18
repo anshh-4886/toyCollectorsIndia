@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/toyCollectorsIndia/static/css/main.22b25e10.css",
+    "main.js": "/toyCollectorsIndia/static/js/main.7ae11938.js",
+    "static/media/lamborghini-huracan-sto.jpg": "/toyCollectorsIndia/static/media/lamborghini-huracan-sto.ed8b6089fdb6cc39d8ee.jpg",
+    "static/media/2018-ford-mustang-gt.jpg": "/toyCollectorsIndia/static/media/2018-ford-mustang-gt.3ade1345046e957ffd4d.jpg",
+    "static/media/aston-martin-valkyrie.jpg": "/toyCollectorsIndia/static/media/aston-martin-valkyrie.bd6c1ac6804620254607.jpg",
+    "static/media/porsche-918-spyder.jpg": "/toyCollectorsIndia/static/media/porsche-918-spyder.72e4070e86a8cbc53f4d.jpg",
+    "index.html": "/toyCollectorsIndia/index.html",
+    "main.22b25e10.css.map": "/toyCollectorsIndia/static/css/main.22b25e10.css.map",
+    "main.7ae11938.js.map": "/toyCollectorsIndia/static/js/main.7ae11938.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.22b25e10.css",
+    "static/js/main.7ae11938.js"
+  ]
+}
